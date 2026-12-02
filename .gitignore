@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ml_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup files
+app_backup.py
+*.bak
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,150 @@
+
+/* Main application */
+.stApp {
+    background: #f0f5f8;
+    color: #18334b;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #102b40;
+}
+
+[data-testid="stSidebar"] :is(p, span, label, h1, h2, h3, small) {
+    color: #dce9f1;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 4px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 10px 8px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #21445b;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    background: #137c80;
+}
+
+/* HeartCare branding */
+.brand {
+    font-size: 29px;
+    font-weight: 750;
+    color: white;
+    letter-spacing: -1px;
+}
+
+.brand-sub,
+.nav-label {
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    color: #a4bac9;
+    margin: 8px 0 22px;
+}
+
+.nav-label {
+    margin: 22px 0 8px;
+}
+
+.model-tag {
+    color: #dce9f1;
+    background: #1b3c52;
+    padding: 14px;
+    border-radius: 9px;
+    line-height: 1.8;
+}
+
+/* Homepage banner */
+.hero {
+    background: linear-gradient(
+        120deg,
+        #124c65,
+        #168d91
+    );
+    border-radius: 18px;
+    color: white;
+    padding: 28px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.hero p {
+    color: #d3ebef;
+    max-width: 650px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d3ebef;
+}
+
+/* Statistics cards */
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #dfe8ed;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 3px 12px #102b4008;
+}
+
+[data-testid="stMetricValue"] {
+    color: #124c65;
+    font-size: clamp(17px, 2vw, 30px);
+}
+
+/* Patient form and graph cards */
+[data-testid="stForm"],
+[data-testid="stPlotlyChart"] {
+    background: white;
+    border: 1px solid #dfe8ed;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 16px #102b4008;
+}
+
+/* Prediction button */
+[data-testid="stFormSubmitButton"] button {
+    background: #087e83;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    min-height: 46px;
+    font-weight: 650;
+}
+
+[data-testid="stFormSubmitButton"] button:hover {
+    background: #126568;
+    color: white;
+}
+
+/* Input fields */
+[data-testid="stNumberInput"] input {
+    background: #f8fafc;
+}
+
+[data-baseweb="select"] > div {
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+/* Main content layout */
+.block-container {
+    padding-top: 2.5rem;
+    max-width: 1450px;
+}
